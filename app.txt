@@ -1,2 +1,1 @@
-DevOps Git Hands-on Lab - Task 1
-Login Feature Implementation Started
+Login Feature - Version B (Main branch update)
